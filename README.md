@@ -1,15 +1,34 @@
-📋 Formulário de Matrícula
+Formulário de Matrícula 📝
 
-Este repositório contém um projeto de formulário de matrícula criado com HTML e CSS — uma página simples e responsiva para coletar dados de alunos, ideal para prática de front‑end ou integração futura com algum backend.
+Projeto de estudo em HTML e CSS — página estática criada para treinar front-end e boas práticas de marcação e layout.
 
-🚀 Sobre
+Visualize online: https://ohiagofreitas.github.io/Formulario-de-Matricula
 
-O Formulario‑de‑Matricula é um exemplo funcional de formulário de cadastro de alunos com campos básicos para matrícula. Serve como base para estudos de HTML semântico, estilização com CSS e estruturação de formulários web.
+💻 Sobre o projeto
 
-📌 Funcionalidades
+O Formulário de Matrícula é um experimento pessoal de criação de formulário web estático, usando apenas HTML5 e CSS3. O objetivo foi praticar:
 
-✔ Formulário com campos de entrada para nome, email, telefone e dados de matrícula
-✔ Layout estilizado com CSS, com foco em organização e responsividade
-✔ Estrutura simples e fácil de entender para fins educativos
-✔ Pronto para ser integrado com validação ou backend no futuro
+Estruturação correta de HTML semântico;
 
+Organização e modularização de estilos com CSS;
+
+Layout limpo e funcional para coleta de dados de matrícula;
+
+🧑‍💻 O que aprendi/pratiquei
+
+Criação de formulários HTML com diversos tipos de campos (texto, email, telefone, select, checkbox, etc);
+
+Estilização com CSS — cores, espaçamentos, tipografia e responsividade;
+
+Publicação de projetos estáticos usando GitHub Pages;
+
+📂 Como visualizar localmente
+# Clone o repositório
+git clone https://github.com/oHiagoFreitas/Formulario-de-Matricula.git
+
+
+# Entre na pasta do projeto
+cd Formulario-de-Matricula
+
+
+# Abra o index.html no navegador
